@@ -1,0 +1,6 @@
+{
+  "name": "Predictive Forecasting of Care Load & Placement Demand",
+  "description": "Predictive analytics, time-series care load, and placement demand forecasting platform for the HHS UAC Program.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
